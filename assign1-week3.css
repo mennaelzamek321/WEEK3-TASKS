@@ -1,0 +1,92 @@
+/* تكليف 1 */
+/* 
+-->>>html 
+<div>Elzero</div>
+*/
+
+
+* {
+  box-sizing: border-box;
+}
+
+div {
+  margin: 20px auto;
+  width: 400px;
+  padding: 20px;
+  background-color: #eee;
+  color: black;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 4px;
+
+  border-top: 5px solid;
+  border-bottom: 5px solid;
+  border-left: 5px solid;
+  border-right: 5px solid;
+  border-image: linear-gradient(to right, #f44336 20%, #2196f3 20%, #2196f3 40%, #4caf50 40%, #4caf50 60%, #e91e63 60%, #e91e63 80%, #673ab7 80%) 1;
+}
+
+div::first-letter {
+  color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 2  */
+/* 
+-->> html
+  <div>
+    <input type="text" placeholder="One">
+  </div>
+  <div>
+    <input type="text" placeholder="Two">
+  </div>
+  <div>
+    <input type="text" placeholder="Three">
+  </div>
+ */
+ *{
+    box-sizing: border-box;
+}
+div{
+    width: 600px;
+    margin: 20px auto;
+    position: relative;
+}
+input{
+    width: 100%;
+    padding: 20px; 
+    background-color: #eee;
+    color: black;
+    caret-color: red;
+    border: none;
+}
+div::after{
+    position: absolute;
+    content: "";
+    height: 5px;
+    width: 100%;
+    bottom: 0px;
+    left: 0;
+    background-image: linear-gradient(to right,rgb(255, 77, 0) 50% ,rgb(0, 128, 98) 50%) ;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,129 @@
+/* تكليف 1  */
+/* 
+--->>html
+<div>One</div>
+<div></div>
+<div>Three</div>
+ */
+
+
+div{
+    height: 60px;
+    width: 300px;
+    align-items: center;
+    background-color: rgb(199, 198, 195);
+    text-align: center;
+    margin: 20px auto;
+    line-height: 60px;
+    
+}
+div:empty{
+    background-color: red;
+}
+
+
+
+
+
+
+
+
+
+
+/* تكليف 2  */
+/* 
+--->>html
+<div>1 Hello, Welcome To Elzero Web School</div>
+*/
+div{
+    width: 300px;
+    margin: 50px auto;
+    background-color: #eee;
+    padding: 20px;
+    position: relative;
+}
+
+div::first-letter{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin-left: -30px;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+/* تكليف 3  */
+/* 
+-->>>html
+
+<p data-person="Osama">This Is Very Very Long Comment Number One</p>
+<p data-person="Ahmed">This Is Very Very Long Comment Number Two</p>
+<p data-person="Sayed">This Is Very Very Long Comment Number Three</p>
+
+*/
+p{
+  background-color: #eee;
+  padding: 15px;
+  width: 400px;
+  margin: 20px auto;
+  position: relative;
+  border-left: 5px solid red;
+}
+
+p::before{
+    width: 45px;
+    content: attr(data-person);
+    padding: 8px;
+    position: absolute;
+    top: 8px;
+    left: -80px;;
+    background-color: #bcb9b9;
+}
+p::after{
+    content: "";
+    position: absolute;
+    left: -24px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: transparent red transparent transparent;
+    }
+
+
+
+
+ /* تكليف 4  */
+ /* 
+ -->>>html
+ 
+ <p>This Is Very Very Long Product Title</p>
+<p>This Is Very Very Long Product Title</p>
+<p>This Is Very Very Long Product Title</p>
+<p>This Is Very Very Long Product Title</p>
+<p>This Is Very Very Long Product Title</p>
+<p>This Is Very Very Long Product Title</p>
+ */
+
+ p{
+  width: 400px;
+  padding: 15px;
+  background-color: #eee; 
+  border-right: 5px solid red;
+  counter-increment: numbers;
+  position: relative;
+  margin: 10px auto;
+  
+}
+
+p::before{
+  content: counter(numbers);
+  position: absolute;
+  color: wheat;
+  background-color: red;
+  padding: 15px;
+  left: -30px;
+  top: 0px;
+}

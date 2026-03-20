@@ -1,0 +1,115 @@
+/* تكليف 1  */
+/* 
+->>>html
+
+        <p>Will Go Up On Hover in Half Second
+            <span>Will Go Down After Half Second</span>
+        </p>
+
+*/
+p{
+    width: 600px;
+    height: 350px;
+    background-color: #eee;
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+    margin:10px auto;
+
+    position: relative;
+
+    -webkit-transition-duration: 0.5s;
+    -moz-transition-duration: 0.5s;
+    -o-transition-duration: 0.5s;
+    transition-duration: 0.5s;
+}
+
+span{
+    display: inline-block;
+    background-color: #cdcccc;
+    padding: 10px;
+    margin: 20px;
+
+    position: relative;
+
+    -webkit-transition-duration: 0.5s;
+    -moz-transition-duration: 0.5s;
+    -o-transition-duration: 0.5s;
+    transition-duration: 0.5s;
+
+    -webkit-transition-delay: 0.5s;
+    -moz-transition-delay: 0.5s;
+    -o-transition-delay: 0.5s;
+    transition-delay: 0.5s;
+}
+
+p:hover{
+    top: -20px;
+}
+
+span:hover{
+    top: 40px;
+}
+
+
+/* تكليف 2  */
+/* 
+-->>html
+
+<div style="
+  background-color: red;
+  color: white;
+  padding: 20px;
+  border: 1px solid blue;
+  font-size: 80px;">
+  Hello Div
+</div>
+
+*/
+
+div{
+    width: 400px;
+    background-color: #eee !important;
+    color: transparent !important;
+    border: hidden !important;
+    font-size: 20px !important;
+    text-align: center;   
+    margin: 20px auto; 
+    position: relative;
+    
+    
+} 
+
+div::after{
+    position: absolute;
+    content: "Elzero";
+    color: black;
+    top: 20px;
+    left: 45%;
+}
+
+
+
+
+/* تكليف 3  */
+/* 
+-->>html
+
+<div>Element</div>
+<div>Element</div>
+<div>Element</div>
+
+*/
+
+:root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+}
+
+div {
+  padding: var(--mainPadding, 10px);
+  border: 2px solid var(--mainColor,black);
+  color: var(--mainColor,red);
+  width: 300px;
+  margin: 10px;
+}

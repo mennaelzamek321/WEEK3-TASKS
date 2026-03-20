@@ -1,0 +1,411 @@
+/*  تكليف  1 */
+/* 
+-->>> html
+
+<div>Elzero</div>
+*/
+
+div{
+    margin: 20px auto;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(225, 88, 38);
+    border-radius: 60px;
+    background-color: #eee;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 6px 0px 0px rgb(225, 88, 38),
+                -6px 0px 0px rgb(26, 157, 218);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 2  */
+/* 
+->>>html
+
+<div class="parent">
+  <div>1</div>
+  <div>2</div>
+  <div>3</div>
+  <div>4</div>
+  <div>5</div>
+  <div>6</div>
+</div>
+*/
+
+.parent{
+    width: 600px;
+    height: 300px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    background-color: #eee;
+    margin: 20px auto;
+    box-sizing: border-box;
+    align-content: space-between;
+    padding: 10px 0px;
+}
+
+.parent div{
+    background-color: #f00;
+    color: white;
+    width: 25%;
+    text-align: center;
+    padding: 5px;
+    height: fit-content;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 3 */
+/* 
+-->>html
+<div class="parent">
+  <div class="one">1</div>
+  <div class="two">2</div>
+  <div class="three">3</div>
+  <div class="four">4</div>
+  <div class="five">5</div>
+  <div class="six">6</div>
+</div>
+*/
+
+.parent{
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: #eee;
+    display: flex;
+    flex-flow: row wrap;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    padding: 10px;
+
+}
+.parent div{
+    background-color: rgb(30, 67, 91);
+    width: 30%;
+    color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+}
+.one{
+    order: 6;
+    height: fit-content;
+    padding: 5px 0px;
+    align-self: flex-end;
+   
+}
+.two{
+    order: 5;
+    
+}
+.three{
+    order: 2;
+    height: fit-content;
+    padding: 5px 0px;
+    align-self: flex-start
+}
+.four{
+    order: 3;
+}
+.five{
+    order: 4;
+
+}
+.six{
+    order: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 4 */
+/* 
+-->>> html
+<div class="parent">
+  <div class="one">1</div>
+  <div class="two">2</div>
+  <div class="three">3</div>
+</div>
+
+*/
+
+.parent{
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: #eee;
+    display: flex;
+    flex-flow: column wrap;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    padding: 10px;
+
+}
+.parent div{
+    background-color: rgb(31, 131, 130);
+    color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+    height: 30%;
+}
+.one{
+    align-self: flex-end;
+    width: 30px;
+}
+.two{
+    align-self: flex-start;
+    width: 50%;
+}
+.three{
+    align-self: flex-end;
+    width: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 5 */
+/* 
+-->>>html
+<div class="parent">
+  <div class="one">1</div>
+  <div class="two">2</div>
+  <div class="three">3</div>
+  <div class="four">4</div>
+</div>
+*/
+
+
+.parent{
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: #eee;
+    display: flex;
+    flex-flow: column wrap;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    padding: 10px;
+    
+
+}
+.parent div{
+    color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+    height: 45%;
+}
+.one{
+    order: 1;
+    align-self: flex-end;
+    width: 15%;
+    background-color: rgb(250, 131, 4);
+}
+.two{
+    order: 4;
+    align-self: flex-start;
+    width: 15%;
+    background-color: rgb(54, 167, 61);
+}
+.three{
+    order: 3;
+    align-self: flex-end;
+    width: 15%;
+    background-color: rgb(79, 61, 34);
+    
+}
+.four{
+    order: 2;
+    width: 15%;
+    align-self: flex-start;
+    background-color: rgb(77, 54, 167);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* تكليف 6  */
+/* 
+-->>> html
+
+<div class="page">
+  <div class="header">
+    <div class="logo">Logo</div>
+    <ul class="links">
+      <li>Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+  <div class="main-area">
+    <div class="content">Content</div>
+    <div class="sidebar">Sidebar</div>
+  </div>
+  <div class="footer">
+    <div class="copyright">Copyright 2021</div>
+    <div class="design">Designed By Elzero</div>
+  </div>
+</div>
+*/
+
+:root{
+    --main-padding:5px;
+    --main-margin:5px;
+    --main-bg:#eeeeee;
+    --section-bg:#b3adad;
+    --main-color:#000000;
+    --main-width: 800px;
+}
+
+.page{
+    padding:var(--main-padding) ;
+    background-color: var(--main-bg);
+    display: flex;
+    width: var(--main-width);
+    margin: 20px auto;
+    height: fit-content;
+    flex-direction: column ;
+    box-sizing: border-box;
+}
+.header{
+    
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    font-size:20px;
+
+    }
+.logo{
+    background:var(--section-bg);
+    color:var(--main-color);
+    flex:1 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: fit-content;
+    padding: var(--main-padding);
+    margin: var(--main-margin);
+
+}
+
+.links{
+    background:var(--section-bg);
+    list-style:none;
+    display:flex;
+    gap:10px;
+    height: fit-content;
+    padding: var(--main-padding);
+    flex:4 0 0;
+    justify-content: end;
+    margin: var(--main-margin);
+    
+
+}
+.main-area{
+    display:flex;
+    justify-content: space-evenly;
+    height: 400px;
+    font-size:20px;
+
+}
+
+.content{
+    background:var(--section-bg);
+    padding:var(--main-padding);
+    margin: var(--main-margin);
+    flex:2 0 0;
+}
+
+.sidebar{
+    background:var(--section-bg);
+    padding:var(--main-padding);
+    margin: var(--main-margin);
+    flex:1 0 0;
+
+}   
+
+.footer{
+    background:var(--section-bg);
+    margin: var(--main-margin);
+    display:flex;
+    font-size:20px;
+    height: fit-content;
+    justify-content: space-between;
+}
+.copyright{
+    padding:var(--main-padding);
+}
+.design{
+    padding:var(--main-padding);
+}

@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+form{
+    margin: 20px auto;
+    width: 500px;
+}
+div{
+    margin: 20px;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+.facebook{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    height: 40px;
+    padding: 10px 25px;
+    background-color: rgb(63, 63, 169);
+    color: white;
+    cursor: pointer;
+}
+.twitter{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    height: 40px;
+    padding: 10px 25px;
+    background-color: rgb(63, 118, 169);
+    color: white;
+    cursor: pointer;
+}
+
+.or{
+    background-color: #eee;
+    height:30px;
+    width: 30px;
+    border-radius: 60px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.user , 
+.pass{
+    height: 30px;
+    width: 80%;
+    display: block;
+    margin: 5px; 
+}
+.check{
+    display: flex;
+    align-items:center;
+    justify-content: space-around;
+    cursor: pointer;
+}
+
+.login{
+    height: 35px;
+    width: 80%;
+    margin: 5px;
+    background-color: rgb(63, 63, 169);
+    color: white;
+    font-size: large;
+    cursor: pointer;
+    border: none;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 17px;
+}
+span{
+    color: rgb(32, 154, 178);
+    cursor: pointer;
+}
+

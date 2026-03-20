@@ -1,0 +1,161 @@
+/* تكليف 1  */
+/* 
+--->>html
+<div></div>
+<div></div>
+<div></div>
+
+*/
+
+div{
+  display: inline-block;
+  counter-increment: numbers;
+  margin: 20px;
+  width: 100px;
+  height: 100px;
+
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  border-radius: 50%;
+
+  border: 3px solid black;
+
+  -webkit-box-shadow: 6px 6px 0px 0 #0017f1d9,
+                      -6px -5px 0px 0 #ff0562e0;
+  -moz-box-shadow: 6px 6px 0px 0 #0017f1d9,
+                   -6px -5px 0px 0 #ff0562e0;
+  box-shadow: 6px 6px 0px 0 #0017f1d9,
+              -6px -5px 0px 0 #ff0562e0;
+
+  position: relative;
+}
+
+div::before{
+  content: counter(numbers);
+  position: absolute;
+  top: -15px;
+  left: 40px;
+  width: 25px;
+  height: 25px;
+  background-color: black;
+  color: white;
+
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  border-radius: 50%;
+
+  text-align: center;
+  line-height: 25px;
+}
+
+
+
+/* تكليف 2  */
+/* 
+-->>html
+<div></div>
+*/
+
+div{
+  width: 100px;
+  height: 100px;
+  margin: auto;
+
+  -webkit-box-shadow: inset 0px 0px 11px 7px #9f9f9f;
+  -moz-box-shadow: inset 0px 0px 11px 7px #9f9f9f;
+  box-shadow: inset 0px 0px 11px 7px #9f9f9f;
+
+  border: 0.2px solid black;
+
+  -webkit-border-top-left-radius: 7px 20px;
+  -moz-border-top-left-radius: 7px 20px;
+  border-top-left-radius: 7px 20px;
+
+  -webkit-border-top-right-radius: 50px;
+  -moz-border-top-right-radius: 50px;
+  border-top-right-radius: 50px;
+
+  -webkit-border-bottom-left-radius: 50px;
+  -moz-border-bottom-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+
+  -webkit-border-bottom-right-radius: 7px 20px;
+  -moz-border-bottom-right-radius: 7px 20px;
+  border-bottom-right-radius: 7px 20px;
+}
+
+/* تكليف 3  */
+/* 
+-->>html
+            <div class="left">
+            <div class="word"><h3>Basic</h3></div>
+                <div class="price">Free</div>
+            </div>
+            <div class="line">
+                <div class="or">or</div>
+            </div>
+
+            <div class="right">
+                <div class="word"><h3>Pro</h3></div>
+                <div class="price">$30</div>
+            </div>
+*/
+
+.left,
+.right{
+  display: inline-block;
+  background-color: #eee;
+  position: relative;
+  width: 250px;
+  height: 300px;
+ margin:20px 50px;
+}
+.word{
+  position: absolute;
+  width: 200px;
+  height: 40px;
+  background-color: #2e9fc8;
+  text-align: center;
+  border-radius: 6px;
+  box-sizing: content-box;
+  margin: 25px;
+  padding-bottom: 20px;
+}
+
+.price{
+  display:inline-block ;
+  position: absolute;
+  height: 200px;
+  width: 200px;
+  border-radius: 120px;
+  background-color: #cac7c7 ;
+  top: 100px;
+  left: 25px;
+  box-sizing: border-box;
+  padding-left: 77px;
+  padding-top: 77px;
+  font-size: xx-large;
+}
+  
+.line{
+  display: inline-block;
+  height: 300px;
+  width: 5px;
+  background-color: #2e9fc8;
+  position: relative;
+  z-index: 1;
+  margin: 20px 30px;
+
+}
+.or{
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background-color: #2e9fc8;
+  z-index: 2;
+  text-align: center;
+  top: 140px ;
+  left:-7px ;
+}
+
